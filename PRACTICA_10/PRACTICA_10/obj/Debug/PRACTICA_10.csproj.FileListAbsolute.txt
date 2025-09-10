@@ -1,0 +1,7 @@
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\PRACTICA_10\PRACTICA_10\bin\Debug\PRACTICA_10.exe.config
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\PRACTICA_10\PRACTICA_10\bin\Debug\PRACTICA_10.exe
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\PRACTICA_10\PRACTICA_10\bin\Debug\PRACTICA_10.pdb
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\PRACTICA_10\PRACTICA_10\obj\Debug\PRACTICA_10.csproj.AssemblyReference.cache
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\PRACTICA_10\PRACTICA_10\obj\Debug\PRACTICA_10.csproj.CoreCompileInputs.cache
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\PRACTICA_10\PRACTICA_10\obj\Debug\PRACTICA_10.exe
+C:\Users\foto1\OneDrive\Escritorio\VISUAL ESTUDIO\PRACTICA_10\PRACTICA_10\obj\Debug\PRACTICA_10.pdb
